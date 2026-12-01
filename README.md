@@ -6,10 +6,9 @@ Tideline is an open-source, cross-platform logging app for amateur radio operato
 offline-first, on a summit, in a park, at a field day or in a contest, and synchronises them with your
 own [Wavelog](https://www.wavelog.org) instance whenever a connection is available.
 
-> **Status: v1.0.0.** Logging, sync, offline DXCC, ADIF, backups, contest mode, activations,
-> Fast Log Entry, several accounts and field mode work and are tested end to end against a mock Wavelog. Test builds go
-> to TestFlight and Google Play (public testing); the store releases follow. Follow the
-> [CHANGELOG](CHANGELOG.md).
+> **Status: v1.0.** Logging, sync, offline DXCC, ADIF, backups, contest mode, activations,
+> Fast Log Entry, several accounts and field mode work and are tested end to end against a mock Wavelog. Tideline is
+> available on the App Store and Google Play. Follow the [CHANGELOG](CHANGELOG.md).
 
 Platforms: **iOS · iPadOS · Android · macOS · Windows** (one Flutter codebase).
 
@@ -56,17 +55,10 @@ Tideline is built around four ideas:
 
 ## Install
 
-**Android (public test release):**
+<a href="https://apps.apple.com/app/tideline-for-wavelog/id6818971370"><img alt="Download Tideline on the App Store (iPhone, iPad and Mac)" src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="54"></a>
+<a href="https://play.google.com/store/apps/details?id=com.ITWebService.tideline"><img alt="Get Tideline on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
 
-<a href="https://play.google.com/store/apps/details?id=com.ITWebService.tideline"><img alt="Join the Android test release on Google Play" src="docs/design/badges/join-google-play.svg" height="64"></a>
-
-**iOS / iPadOS (public beta):**
-
-<a href="https://testflight.apple.com/join/T8sejHVN"><img alt="Join the iPhone and iPad beta on TestFlight" src="docs/design/badges/join-testflight.svg" height="64"></a>
-
-Requires the free TestFlight app from Apple.
-
-Both are test releases. The App Store and Mac App Store links will appear here once the store versions are live.
+The App Store version runs on iPhone, iPad and Mac.
 
 Windows (portable zip, MSIX) and an experimental Linux tarball are attached to each
 [GitHub release](https://github.com/ceotjoe/tideline/releases) with checksums.
