@@ -2,6 +2,16 @@
 
 _Version 0.4 (Fast Log Entry, accounts, field mode)._
 
+## Installing Tideline
+
+<a href="https://apps.apple.com/app/tideline-for-wavelog/id6818971370"><img align="middle" alt="Download Tideline on the App Store (iPhone, iPad and Mac)" src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="40"></a>
+<a href="https://play.google.com/store/apps/details?id=com.ITWebService.tideline"><img align="middle" alt="Get Tideline on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60"></a>
+
+The App Store version runs on iPhone, iPad and Mac. Windows and Linux builds are on the
+[GitHub releases page](https://github.com/ceotjoe/tideline/releases).
+
+## Contents
+
 1. [First setup](first-setup.md)
 1. [Creating a Wavelog API token](api-token.md)
 1. [Logging offline](logging-offline.md)
