@@ -4,8 +4,8 @@ _Version 0.4 (Fast Log Entry, Konten, Feldmodus)._
 
 ## Tideline installieren
 
-<a href="https://apps.apple.com/app/tideline-for-wavelog/id6818971370"><img align="middle" alt="Tideline im App Store laden (iPhone, iPad und Mac)" src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="40"></a>
-<a href="https://play.google.com/store/apps/details?id=com.ITWebService.tideline"><img align="middle" alt="Tideline bei Google Play herunterladen" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60"></a>
+<a href="https://apps.apple.com/app/tideline-for-wavelog/id6818971370"><img align="middle" alt="Tideline im App Store laden (iPhone, iPad und Mac)" src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/de-de" height="40"></a>
+<a href="https://play.google.com/store/apps/details?id=com.ITWebService.tideline"><img align="middle" alt="Tideline bei Google Play herunterladen" src="https://play.google.com/intl/de_de/badges/static/images/badges/de_badge_web_generic.png" height="52"></a>
 
 Die App-Store-Version läuft auf iPhone, iPad und Mac. Windows- und Linux-Builds findest du auf der
 [GitHub-Releases-Seite](https://github.com/ceotjoe/tideline/releases).
