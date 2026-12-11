@@ -14,7 +14,7 @@ workspace:
   - packages/wavelog_mock
 
 dev_dependencies:
-  very_good_analysis: ^11.0.0
+  very_good_analysis: ^11.1.0
 
 # Native SQLite build used by package:sqlite3 (drift): plain SQLite, no
 # encryption of our own — see docs/adr/0034-remove-app-level-encryption.md.
