@@ -166,7 +166,7 @@ class Accounts extends Table with TableInfo<Accounts, AccountsData> {
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(id)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (id)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -777,8 +777,8 @@ class StationProfiles extends Table
 
   @override
   List<String> get customConstraints => const [
-    'PRIMARY KEY(id)',
-    'UNIQUE(account_id, remote_id)',
+    'PRIMARY KEY (id)',
+    'UNIQUE (account_id, remote_id)',
   ];
   @override
   bool get dontWriteConstraints => true;
@@ -1429,7 +1429,7 @@ class ContestDefinitions extends Table
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(id)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (id)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -1991,7 +1991,7 @@ class ContestSessions extends Table
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(id)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (id)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -2801,7 +2801,7 @@ class Activations extends Table with TableInfo<Activations, ActivationsData> {
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(id)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (id)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -4098,7 +4098,7 @@ class Qsos extends Table with TableInfo<Qsos, QsosData> {
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(id)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (id)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -6077,7 +6077,7 @@ class QsoSync extends Table with TableInfo<QsoSync, QsoSyncData> {
 
   @override
   List<String> get customConstraints => const [
-    'PRIMARY KEY(qso_id, account_id)',
+    'PRIMARY KEY (qso_id, account_id)',
   ];
   @override
   bool get dontWriteConstraints => true;
@@ -6916,7 +6916,7 @@ class ContestLinks extends Table
 
   @override
   List<String> get customConstraints => const [
-    'PRIMARY KEY(session_id, qso_id)',
+    'PRIMARY KEY (session_id, qso_id)',
   ];
   @override
   bool get dontWriteConstraints => true;
@@ -7187,7 +7187,7 @@ class SerialAllocations extends Table
 
   @override
   List<String> get customConstraints => const [
-    'PRIMARY KEY(session_id, serial)',
+    'PRIMARY KEY (session_id, serial)',
   ];
   @override
   bool get dontWriteConstraints => true;
@@ -7449,7 +7449,7 @@ class ProgramRules extends Table
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(program)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (program)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -7747,7 +7747,7 @@ class ReferencePacks extends Table
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(id)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (id)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -8196,7 +8196,7 @@ class DxccEntities extends Table
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(dxcc)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (dxcc)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -8585,7 +8585,7 @@ class DxccPrefixes extends Table
 
   @override
   List<String> get customConstraints => const [
-    'PRIMARY KEY(prefix_or_call, exact)',
+    'PRIMARY KEY (prefix_or_call, exact)',
   ];
   @override
   bool get dontWriteConstraints => true;
@@ -8946,7 +8946,7 @@ class ProgramReferences extends Table
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(program, ref)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (program, ref)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -9281,7 +9281,7 @@ class ScpCalls extends Table with TableInfo<ScpCalls, ScpCallsData> {
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(call)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (call)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -9519,7 +9519,7 @@ class WorkedBefore extends Table
 
   @override
   List<String> get customConstraints => const [
-    'PRIMARY KEY(account_id, call, band, mode)',
+    'PRIMARY KEY (account_id, call, band, mode)',
   ];
   @override
   bool get dontWriteConstraints => true;
@@ -9911,7 +9911,7 @@ class Devices extends Table with TableInfo<Devices, DevicesData> {
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(id)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (id)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -10178,7 +10178,7 @@ class PeerCursors extends Table with TableInfo<PeerCursors, PeerCursorsData> {
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY(device_id)'];
+  List<String> get customConstraints => const ['PRIMARY KEY (device_id)'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -10368,7 +10368,7 @@ class Settings extends Table with TableInfo<Settings, SettingsData> {
   }
 
   @override
-  List<String> get customConstraints => const ['PRIMARY KEY("key")'];
+  List<String> get customConstraints => const ['PRIMARY KEY ("key")'];
   @override
   bool get dontWriteConstraints => true;
 }
@@ -10566,7 +10566,7 @@ class ShortcutBindings extends Table
 
   @override
   List<String> get customConstraints => const [
-    'PRIMARY KEY(command_id, platform)',
+    'PRIMARY KEY (command_id, platform)',
   ];
   @override
   bool get dontWriteConstraints => true;
