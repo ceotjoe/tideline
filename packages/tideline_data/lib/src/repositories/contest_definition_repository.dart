@@ -161,7 +161,7 @@ class ContestDefinitionRepository {
     try {
       def = ContestDefinition.parse(json);
     } on ContestDefinitionException catch (e) {
-      return Future.value(
+      return Future.syncValue(
         ContestImportRejected(ContestImportError.invalid, exception: e),
       );
     }
