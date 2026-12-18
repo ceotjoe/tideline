@@ -140,7 +140,7 @@ class QsoEvictionRepository {
   /// from the log cannot lose it.
   Future<int> evict(String accountId, Iterable<String> qsoIds) {
     final wanted = qsoIds.toSet();
-    if (wanted.isEmpty) return Future.value(0);
+    if (wanted.isEmpty) return Future.syncValue(0);
     return _db.transaction(() async {
       final now = _now();
       var removed = 0;
