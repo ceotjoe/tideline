@@ -22,9 +22,9 @@ dependencies:
   go_router: ^18.2.1
   http: ^1.7.0
   intl: ^0.20.3
-  local_auth: ^3.0.2
+  local_auth: ^3.0.4
   material_ui: ^1.14.0
-  path_provider: ^2.1.6
+  path_provider: ^2.1.7
   tideline_adif:
     path: ../packages/tideline_adif
   tideline_data:
